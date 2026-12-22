@@ -1,0 +1,11 @@
+[
+  {"name": "人民网", "url": "http://www.people.com.cn/rss/politics.xml"},
+  {"name": "36氪", "url": "https://36kr.com/feed-newsflash"},
+  {"name": "IT之家", "url": "https://www.ithome.com/rss/"},
+  {"name": "Solidot", "url": "https://www.solidot.org/index.rss"},
+  {"name": "少数派", "url": "https://sspai.com/feed"},
+  {"name": "纽约时报中文", "url": "https://cn.nytimes.com/rss/"},
+  {"name": "FT中文网", "url": "https://www.ftchinese.com/rss/feed"},
+  {"name": "DW中文", "url": "https://rss.dw.com/rdf/rss-chi-all"},
+  {"name": "新浪新闻", "url": "https://rss.news.sina.com.cn/news/china/roll.xml"}
+]
